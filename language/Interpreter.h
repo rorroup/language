@@ -902,7 +902,7 @@ Language::VALUE_TABLE_TYPE& Language::GET_ASSIGNMENT_TABLE_GLOBAL(Execution_tL& 
     return VALUE_TABLE;
 }
 
-#define tagCOUPLE(l, r) (((l) << 8) | (r))
+#define tagCOUPLE(l, r) (((l) << (sizeof(tok_tag) * CHAR_BIT)) | (r))
 
 Language::SOLVE_RESULT Language::script_run(Thread_tL& thread LANGUAGE_SOLVER_SIGNATURE)
 {
