@@ -564,6 +564,7 @@ namespace Language
         // Symbol tags, in text length descending order.
 
         { LANGUAGE_TTAG_NAME(UNARY_SPREAD),         "...",      PRECEDENCE_UNARY            | ASSOCIATIVITY_RIGHT_TO_LEFT },
+
         { LANGUAGE_TTAG_NAME(ASSIGN_SHIFT_LEFT),    "<<=",      PRECEDENCE_ASSIGNMENT       | ASSOCIATIVITY_RIGHT_TO_LEFT },
         { LANGUAGE_TTAG_NAME(ASSIGN_SHIFT_RIGHT),   ">>=",      PRECEDENCE_ASSIGNMENT       | ASSOCIATIVITY_RIGHT_TO_LEFT },
         { LANGUAGE_TTAG_NAME(ASSIGN_ADD),           "+=",       PRECEDENCE_ASSIGNMENT       | ASSOCIATIVITY_RIGHT_TO_LEFT },
